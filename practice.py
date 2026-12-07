@@ -12,3 +12,4 @@ num2=float(input("enter the 1st number"))
 avg=(num1+num2)/2
 print(avg)
 print("The Average of two numbers is ", avg)
+print("The Average of two numbers is ", avg)
